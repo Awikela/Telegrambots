@@ -1,0 +1,12 @@
+﻿# secrets
+.env
+
+# data
+data/users.json
+
+# deps
+node_modules/
+
+# os
+.DS_Store
+Thumbs.db
